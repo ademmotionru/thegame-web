@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>day14</title>
+<style>html,body{margin:0;height:100%;background:#fff;color:#000;font:600 18px -apple-system,system-ui,sans-serif}
+main{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.f{display:grid;grid-template-columns:repeat(7,14px);grid-auto-rows:14px}.f i{display:block}.f i.b{background:#000}
+p{margin:0;color:#8e8e93}</style></head>
+<body><main><div class="f" id="f"></div><p>loading…</p></main>
+<script>const a=[".......",".#...#.",".......","..###.."];const f=document.getElementById('f');
+a.join('').split('').forEach(c=>{const i=document.createElement('i');if(c=='#')i.className='b';f.appendChild(i)});</script>
+</body></html>
